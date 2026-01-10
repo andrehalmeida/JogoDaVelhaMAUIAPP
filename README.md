@@ -35,5 +35,5 @@
 
 | Jogo em execução | Vitória X | Empate |
 |-----------------|-----------|--------|
-| ![Tabuleiro](jdv.png) | ![Vitoria](winner.png) | ![Empate](isdraw.png) |
+| ![Tabuleiro](./ScreenShots/jdv.png) | ![Vitoria](./ScreenShots/winner.png) | ![Empate](./ScreenShots/isdraw.png) |
 
